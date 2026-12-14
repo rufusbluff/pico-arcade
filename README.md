@@ -30,10 +30,6 @@ Choose a game with the joystick, press **A** to play and **B** to go back to the
 
 To run it, copy every `.py` file onto a Pico 2 running MicroPython.
 
-## How I built it
-
-I wrote the code together with an AI coding assistant. I decided what it should do, worked through the code with the assistant, and tested every version on the real hardware, finding faults and checking the fixes until it worked reliably.
-
 ## What it involved
 
 - Soldering the headers and assembling the hardware
